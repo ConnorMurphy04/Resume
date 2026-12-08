@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connor J. Murphy Resume</title>
+<meta name="claude:search" content="A one-page online resume for an entry-level IT and network candidate. Visitors read education, certifications, technical skills, projects and work history laid out like a clean printed CV. Also known as a CV, resume page or portfolio summary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, calm, recruiter-readable — a well-set printed CV.
+   IDEA: a planning-office spec sheet; ruled sections, verdict-style summary up top.
+   PICTURE: the summary band with key credentials as the first-screen anchor.
+   COLOUR and TYPE: stone ground, black ink, brick accent; Schibsted Grotesk.
+   LAYOUT: single 860px column, section label in a left margin above 700px. */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--paper:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b5650,#aaa49c);--rule:light-dark(#d6d1ca,#3a3531);--acc:light-dark(#c8371e,#ec6a52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sheet{max-width:900px;margin:clamp(0px,4vw,48px) auto;background:var(--paper);padding:clamp(24px,5vw,56px);box-shadow:0 1px 0 var(--rule),0 20px 50px -30px rgba(0,0,0,.35)}
+header h1{font-size:clamp(34px,6vw,48px);line-height:1.05;margin:0 0 10px;font-weight:700;text-wrap:balance}
+.contact{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:15px}
+.contact span{white-space:nowrap}
+.summary{margin:28px 0 8px;padding:20px 22px;border-left:4px solid var(--acc);background:light-dark(#f5f3f0,#1b1916)}
+.summary p{margin:0;font-size:17px;max-width:68ch}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
+.keys li{border:1px solid var(--rule);padding:4px 10px;font-size:14px;background:var(--paper)}
+</style>
+<main class="sheet">
+<header>
+  <h1>Connor J. Murphy</h1>
+  <div class="contact">
+    <span>Salem, OR</span>
+    <span>760-895-8971</span>
+    <span>cmurphy1999@icloud.com</span>
+    <span><a href="https://github.com/ConnorMurphy04">github.com/ConnorMurphy04</a></span>
+  </div>
+</header>
+<section class="summary">
+  <p>Computer Science graduate (College Honors) focused on networking and systems administration. Hands-on with Cisco networking, Microsoft 365, Intune and PowerShell automation, with real-world experience explaining fiber infrastructure to customers.</p>
+  <ul class="keys">
+    <li>B.S. Computer Science, 2026</li>
+    <li>CCNA in progress (Dec 2026)</li>
+    <li>VLANs · NAT · ACLs · IPsec VPN</li>
+    <li>Microsoft 365 / Entra ID / Intune</li>
+    <li>PowerShell · Python · SQL · Linux</li>
+  </ul>
+</section>
+
+<style>
+.sec{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 32px;padding:26px 0 6px;border-top:1px solid var(--rule);margin-top:22px}
+.sec>h2{font-size:15px;font-weight:700;color:var(--acc);margin:0 0 8px;letter-spacing:.01em}
+@media(min-width:700px){.sec{grid-template-columns:150px minmax(0,1fr)}.sec>h2{margin-top:3px}}
+.item{margin:0 0 20px}
+.item:last-child{margin-bottom:8px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
+.row h3{font-size:17px;margin:0;font-weight:700}
+.when{color:var(--mute);font-size:15px;white-space:nowrap}
+.role{color:var(--mute);font-size:15px;margin:2px 0 6px}
+.item p{margin:6px 0 0}
+ul.b{margin:6px 0 0;padding-left:1.15em}
+ul.b li{margin:3px 0}
+.skills{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.skills div{display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+@media(min-width:560px){.skills div{grid-template-columns:130px minmax(0,1fr);gap:16px}}
+.skills b{font-weight:500;color:var(--mute);font-size:15px}
+</style>
+
+<section class="sec">
+  <h2>Education</h2>
+  <div>
+    <div class="item">
+      <div class="row"><h3>Willamette University</h3><span class="when">May 2026</span></div>
+      <div class="role">B.S. Computer Science, College Honors · GPA 3.27 · NCAA Division III Men's Golf</div>
+      <p><b>Relevant coursework:</b> Networks &amp; Systems, Data Structures, Analysis of Algorithms, Data Management with SQL, Web Development, Mobile App Development, Foundations of HCI, Understanding AI, Statistics</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Cisco Certified Network Associate (CCNA)</h3><span class="when">Expected Dec 2026</span></div>
+      <div class="role">In progress</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><b>Languages</b><span>Python, PowerShell, SQL, PHP, Linux, HTML</span></div>
+    <div><b>Technical</b><span>Microsoft 365 and Entra ID administration; Intune and Autopilot; Windows 11; networking (VLANs, DHCP, NAT, ACLs, IPsec VPN); building, debugging and testing software; personal AI agents and generative AI</span></div>
+    <div><b>Administrative</b><span>Microsoft Word, Excel, PowerPoint, Outlook; Adobe Acrobat</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Projects</h2>
+  <div>
+    <div class="item">
+      <div class="row"><h3>IT Homelab: Ridgeline Builders</h3><span class="when">2026</span></div>
+      <div class="role">Systems Administrator · Microsoft 365, Entra ID, Intune, Autopilot, PowerShell, Cisco IOS, Jira · <a href="https://github.com/ConnorMurphy04/IT-Homelab">GitHub repo</a></div>
+      <ul class="b">
+        <li>Administered IT for a simulated construction company in a live Microsoft 365 tenant of 15 accounts, with group-based licensing, least-privilege admin roles, and MFA enforced through 2 Conditional Access policies.</li>
+        <li>Wrote 5 PowerShell scripts with Microsoft Graph, including a 4-step offboarding process run as a single command.</li>
+        <li>Deployed Windows 11 through Intune and Autopilot and tracked an 11-device asset inventory.</li>
+        <li>Designed a 2-site network in Cisco Packet Tracer with 3 segmented VLANs, NAT, and an IPsec VPN at 0% packet loss.</li>
+        <li>Ran a Jira help desk with 4 SLAs, 5 resolved incidents, and 6 runbooks; verified backups by restoring a deleted user, file version, and laptop folder.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>PitStop.com E-Commerce Platform</h3></div>
+      <div class="role">Lead Designer · HTML, CSS, PHP, SQL</div>
+      <p>Built a dynamic multi-page automotive web store with product catalog and working shopping cart; designed a SQL-backed product database and admin dashboard; implemented responsive UI and structured navigation.</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Social Golf Mobile Application</h3></div>
+      <div class="role">Co-Designer · Python, React Native, Firebase, Expo</div>
+      <p>Co-developed a full-stack mobile and web golf social platform with Firebase authentication and backend; designed multi-screen architecture with profiles, posts, and persistent user data; collaborated through Git-based version control and iterative deployment.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Experience</h2>
+  <div>
+    <div class="item">
+      <div class="row"><h3>Ezee Fiber</h3><span class="when">Nov 2026 – Present</span></div>
+      <div class="role">Account Representative · Salem, OR</div>
+      <ul class="b">
+        <li>Sell fiber internet door to door, checking service availability and handing new accounts off for install.</li>
+        <li>Explain fiber to customers, including how it compares to cable and DSL, symmetrical speeds, and installation from the fiber drop to the ONT and router.</li>
+        <li>Assess household needs (devices, remote work, streaming) to recommend plans and Wi-Fi coverage, including mesh, and help troubleshoot internet problems.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>SBEMP, LLP</h3><span class="when">May 2022 – Present</span></div>
+      <div class="role">Legal Office Assistant / Research Assistant · Indian Wells, CA</div>
+      <ul class="b">
+        <li>Handle client intake and onboarding; communicate clearly with attorneys and staff, orally and in writing, to gather information for correspondence and agreements.</li>
+        <li>Research active litigation matters on deadline and maintain confidential client records in digital case management systems.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Leadership</h2>
+  <div>
+    <div class="item">
+      <div class="row"><h3>Sigma Chi Fraternity, Willamette University</h3></div>
+      <div class="role">Philanthropy Chair</div>
+    </div>
+  </div>
+</section>
+</main>
+</body>
+</html>
